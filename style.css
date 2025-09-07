@@ -1,0 +1,306 @@
+* {
+  /* border: 1px solid red; */
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --purple100: hsl(254, 88%, 90%);
+  --purple500: hsl(256, 67%, 59%);
+  --yellow100: hsl(31, 66%, 93%);
+  --yello500: hsl(39, 100%, 71%);
+  --white: hsl(0, 0%, 100%);
+  --background: hsl(0, 0%, 97%);
+  --black: hsl(0, 0%, 7%);
+  --mainFont: "DM Sans", sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  font-family: var(--mainFont);
+  background-color: var(--background);
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+main article {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem;
+  border-radius: 1rem;
+}
+
+.social-media-ai {
+  background-color: var(--purple500);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.social-media-ai h1 {
+  font-size: 2rem;
+  font-weight: 450;
+}
+
+.social-media-ai p {
+  color: var(--yellow100);
+}
+
+.social-media-ai img {
+  width: 10rem;
+}
+
+.social-media-ai span {
+  color: var(--yello500);
+}
+
+.multiple-platforms {
+  background-color: white;
+}
+
+.multiple-platforms h1 {
+  text-align: center;
+  font-weight: 500;
+}
+
+.multiple-platforms img {
+  display: block;
+  width: 25rem;
+  margin: 0 auto;
+}
+
+.consistent-schedule {
+  background-color: var(--yello500);
+}
+
+.consistent-schedule h1 {
+  font-weight: 500;
+}
+
+.consistent-schedule img {
+  width: 15rem;
+}
+
+.schedule-posts {
+  background-color: var(--purple100);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.schedule-posts img {
+  width: 23rem;
+}
+
+.grow-followers {
+  background-color: var(--purple500);
+  color: var(--white);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.grow-followers h1 {
+  font-weight: 450;
+}
+
+.grow-followers img {
+  width: 15rem;
+}
+
+.audience-growth {
+  background-color: white;
+}
+
+.audience-growth h1 {
+  font-size: 2.5rem;
+  font-weight: 450;
+}
+
+.audience-growth img {
+  width: 10rem;
+}
+
+.create-schedule-content {
+  background-color: var(--yellow100);
+}
+
+.create-schedule-content h1 {
+  font-weight: 500;
+}
+
+.create-schedule-content img {
+  width: 10rem;
+}
+
+.ai-content-writing {
+  background-color: var(--yello500);
+}
+
+.ai-content-writing h1 {
+  font-weight: 500;
+}
+
+.ai-content-writing img {
+  width: 16rem;
+}
+
+@media screen and (min-width: 75rem) {
+  main {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: auto auto;
+    gap: 1rem;
+    grid-template-areas:
+      "a b b c"
+      "d e f c"
+      "d g h h";
+  }
+
+  main{
+    padding: 2rem;
+  }
+
+  main article {
+    padding: 2rem;
+  }
+
+  .social-media-ai {
+    grid-area: b;
+  }
+
+  .social-media-ai h1 {
+    font-size: 4.5rem;
+    text-align: center;
+  }
+
+  .social-media-ai p {
+    font-size: 1.3rem;
+  }
+
+  .multiple-platforms {
+    grid-area: e;
+    overflow: hidden;
+  }
+
+  .multiple-platforms img {
+    margin-left: 2.5rem;
+  }
+
+  .multiple-platforms h1 {
+    font-size: 2.7rem;
+    text-align: left;
+  }
+
+  .consistent-schedule {
+    grid-area: f;
+    position: relative;
+    z-index: -1;
+    overflow: hidden;
+  }
+
+  .consistent-schedule img {
+    width: 18rem;
+    position: absolute;
+    top: 17rem;
+    z-index: 1;
+  }
+
+  .consistent-schedule h1 {
+    font-size: 2.6rem;
+  }
+
+  .schedule-posts {
+    grid-area: c;
+    /* position: relative; */
+    overflow: hidden;
+  }
+
+  .schedule-posts img {
+    /* position: absolute;
+    left: 1.9rem; */
+    margin-left: 9rem;
+    width: 28rem;
+  }
+
+  .schedule-posts h1 {
+    font-size: 2.5rem;
+    font-weight: 600;
+  }
+
+  .schedule-posts p {
+    font-size: 1.6rem;
+    margin-top: 1rem;
+    line-height: 2rem;
+  }
+
+  .grow-followers {
+    grid-area: h;
+    display: flex;
+    flex-direction: row;
+  }
+
+  .grow-followers h1 {
+    font-size: 3rem;
+  }
+
+  .audience-growth {
+    grid-area: g;
+  }
+
+  .audience-growth p {
+    font-size: 1.5rem;
+  }
+
+  .audience-growth img {
+    width: 15rem;
+    margin-top: 1rem;
+  }
+
+  .create-schedule-content {
+    grid-area: a;
+    height: 140%;
+  }
+
+  .create-schedule-content h1 {
+    font-size: 3rem;
+  }
+
+  .create-schedule-content span {
+    color: var(--purple500);
+  }
+
+  .create-schedule-content img{
+    width: 14rem;
+    margin-top: 1rem;
+  }
+
+  .ai-content-writing {
+    grid-area: d;
+    height: 82%;
+    align-self: end; /* pushes it toward the bottom of its grid cell */
+  }
+
+  .ai-content-writing h1 {
+    font-size: 3.6rem;
+  }
+
+  .ai-content-writing img {
+    width: 20rem;
+  }
+}
